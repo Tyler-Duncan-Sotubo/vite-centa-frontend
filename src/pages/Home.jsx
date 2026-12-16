@@ -1,6 +1,7 @@
 import Layout from "../Layout";
 import Header from "../Sections/Header/Header";
 import SassTwoBanner from "../Sections/Banner/SassTwoBanner/SassTwoBanner";
+import CustomerStory from "../Sections/SassLandingTwo/CustomerStory/CustomerStory";
 import TopNotch from "../Sections/SassLandingTwo/TopNotch/TopNotch";
 import SassTwoChoos from "../Sections/SassLandingTwo/SassTwoChoose/SassTwoChoos";
 import BrandSlider from "../Components/BrandSlider/BrandSlider";
@@ -15,6 +16,7 @@ const Home = () => {
       <div className="sass-landing-body body-container">
         <Header variant={"sass"} />
         <SassTwoBanner />
+        <CustomerStory />
         <TopNotch />
         <SassTwoChoos />
         <BrandSlider
