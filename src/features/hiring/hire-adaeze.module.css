@@ -1,0 +1,51 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+.column {
+  min-height: 310px;
+  padding: 20px 18px;
+  border-radius: 20px;
+  background: #eef4f0;
+}
+.column > p {
+  margin-bottom: 14px;
+  font-size: 17px;
+  font-weight: 600;
+}
+.card {
+  margin-bottom: 10px;
+  padding: 15px 16px;
+  border: 1px solid #cfdcd4;
+  border-radius: 12px;
+  background: #ffffff;
+}
+.card strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+}
+.card span {
+  color: var(--color-ink-2);
+  font-size: 16px;
+}
+.adaeze {
+  border-color: #166443;
+  background: #166443;
+  color: #ffffff;
+  animation: land 0.35s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.adaeze span {
+  color: var(--color-mint);
+}
+@keyframes land {
+  from {
+    transform: translateX(-46px) rotate(-3deg);
+  }
+}
+@media (max-width: 520px) {
+  .column {
+    min-height: 0;
+  }
+}

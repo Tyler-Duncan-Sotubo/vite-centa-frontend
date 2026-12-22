@@ -1,0 +1,49 @@
+.hours {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 26px;
+  color: var(--color-ink-2);
+  font-size: 15px;
+}
+@media (max-width: 760px) {
+  .hours span:nth-child(even) {
+    display: none;
+  }
+}
+.staff {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr));
+  gap: 12px;
+}
+.staff li {
+  padding: 16px 18px;
+  border-radius: 14px;
+  outline: 1.5px solid transparent;
+  outline-offset: -1.5px;
+  transition: background-color 0.2s;
+}
+.staff strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 600;
+}
+.staff span {
+  font-size: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.leave {
+  background: #ddd5ff;
+}
+.staff .waiting {
+  outline: 1.5px dashed #8b96a0;
+}
+.home {
+  background: #eef1f3;
+  color: var(--color-ink-2);
+}
+.in {
+  background: #cfeadb;
+}
+.late {
+  background: #ffdfa8;
+}
