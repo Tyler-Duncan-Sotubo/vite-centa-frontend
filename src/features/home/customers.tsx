@@ -8,7 +8,7 @@ const LOGOS = [
   { name: "tooXclusive", src: tooxclusive, width: 98 },
   { name: "LSA Home", src: lsaHome, width: 88 },
   { name: "Cleverbeam", src: cleverbeam, width: 146 },
-  { name: "SalesCenta", src: salescenta, width: 150 },
+  { name: "SalesCenta", src: salescenta, width: 136 },
 ];
 
 export function Customers() {
