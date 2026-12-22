@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import salescenta from "@/assets/logos/salescenta.png";
+import salescenta from "@/assets/logos/salescenta-color.png";
 import { Grow } from "@/components/motion/scroll";
 import { Closing } from "@/components/site/closing";
 import { PageHero } from "@/components/site/page-hero";
