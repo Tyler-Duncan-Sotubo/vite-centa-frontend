@@ -1,0 +1,30 @@
+/** Addresses from the old site, so links and search results keep working. */
+export const MOVED: Record<string, string> = {
+  "/core-hr": "/products/people",
+  "/attendance": "/products/time",
+  "/leave-management": "/products/time",
+  "/recruitment": "/products/hiring",
+  "/performance": "/products/performance",
+  "/payroll": "/products/payroll",
+  "/expenses": "/products/payroll",
+  "/assets": "/products/payroll",
+  "/employee-self-service": "/products/phone-app",
+  "/pricing-plan": "/pricing",
+  "/about-us": "/about",
+  "/why-us": "/about",
+  "/our-services": "/",
+  "/contact-us": "/contact",
+
+  // The old blog.
+  "/blog/payroll-compliance": "/blog/payroll-deadlines-nigeria",
+  "/blog/payroll-errors-impact": "/blog/payroll-deadlines-nigeria",
+  "/blog/payroll-accuracy-importance": "/blog/paye-calculation-nigeria",
+  "/blog/importance-payroll-transparency": "/blog/paye-calculation-nigeria",
+  "/blog/salary-advance-benefits": "/blog/salary-advance-nigeria",
+  "/blog/roll-of-employee-satisfaction": "/blog/employee-recognition-examples",
+  "/blog/category/hr-policy": "/blog/managing-people",
+  "/blog/category/operations": "/blog/managing-people",
+  "/blog/category/:name": "/blog/payroll-and-tax",
+  "/blog/tag/:name": "/blog",
+  "/blog/search": "/blog",
+};

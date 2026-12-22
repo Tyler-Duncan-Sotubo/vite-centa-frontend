@@ -1,0 +1,278 @@
+.section {
+  overflow: hidden;
+  transition: background-color 0.45s ease;
+}
+.day {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px 60px;
+  min-height: 450px;
+}
+
+/* The pad, with two more pages showing underneath */
+.pad {
+  position: relative;
+  flex: 0 1 300px;
+  min-width: 270px;
+  padding-top: 10px;
+}
+.leaf,
+.under {
+  width: 100%;
+  height: 390px;
+  border-radius: 12px;
+  background: #ffffff;
+  overflow: hidden;
+}
+.leaf {
+  position: relative;
+}
+.under,
+.torn {
+  position: absolute;
+  top: 10px;
+  left: 0;
+}
+.under {
+  background: #cbd6d8;
+  transform: rotate(3.2deg);
+}
+.under + .under {
+  background: #e6ecec;
+  transform: rotate(1.4deg);
+}
+.monthName {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  background: var(--color-panel);
+  color: var(--color-cream);
+  font-size: 16px;
+  font-weight: 600;
+}
+.date {
+  padding: 26px 20px 22px;
+  font-family: var(--font-display);
+  text-align: center;
+}
+.number {
+  padding-right: 0.06em;
+  font-size: 190px;
+  font-weight: 700;
+  font-variant-numeric: lining-nums;
+  letter-spacing: -0.06em;
+  line-height: 0.82;
+}
+.weekday {
+  margin-top: 30px;
+  font-size: 25px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.tear {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  width: 100%;
+  height: 62px;
+  border-top: 2px dashed #c5cdd5;
+  color: var(--color-teal);
+  font-size: 16px;
+  font-weight: 600;
+}
+.tear:hover {
+  background: #f1f6f6;
+}
+.tear:focus-visible {
+  outline-offset: -5px;
+}
+.torn {
+  pointer-events: none;
+  transform-origin: 20% 0;
+  animation: tear 0.7s cubic-bezier(0.5, 0.05, 0.8, 0.6) forwards;
+}
+
+.words {
+  flex: 1 1 340px;
+  min-width: 0;
+}
+.words dl > div {
+  padding: 14px 0 18px;
+  border-top: 1.5px solid var(--color-ink);
+}
+.words dt {
+  font-size: 16px;
+  font-weight: 700;
+}
+.words dd {
+  margin-top: 4px;
+  font-size: 17px;
+  line-height: 1.45;
+}
+.art {
+  display: flex;
+  flex: 0 1 330px;
+  align-items: center;
+  align-self: stretch;
+  justify-content: center;
+  min-width: 272px;
+}
+.arrive {
+  animation: arrive 0.45s ease-out both;
+}
+
+/* The strip of thirty days */
+.strip {
+  padding: 20px 24px 22px;
+  border-radius: 18px;
+  background: #ffffff;
+}
+.days {
+  display: grid;
+  grid-template-columns: repeat(30, minmax(0, 1fr));
+  min-width: 860px;
+  padding: 3px;
+}
+.cell {
+  min-width: 0;
+  padding: 8px 3px;
+  border-radius: 10px;
+  text-align: center;
+}
+button.cell:hover {
+  background: #f1f6f6;
+}
+button.cell[aria-pressed="true"] {
+  background: #e9f1f1;
+}
+.bars {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  height: 100px;
+}
+.bars span {
+  height: 18px;
+  border-radius: 4px;
+}
+.bars .payday {
+  height: 96px;
+}
+.cellDate {
+  display: block;
+  margin-top: 8px;
+  padding-block: 6px;
+  border-radius: 7px;
+  color: var(--color-ink-2);
+  font-size: 15px;
+}
+button .cellDate {
+  background: #dfe7e8;
+  color: var(--color-ink);
+  font-weight: 700;
+}
+button[aria-pressed="true"] .cellDate {
+  background: var(--color-ink);
+  color: #ffffff;
+}
+.cellDay {
+  display: block;
+  margin-top: 3px;
+  color: var(--color-ink-2);
+  font-size: 13px;
+}
+.weekend .cellDate,
+.weekend .cellDay {
+  color: #66727e;
+}
+
+/* Bits of paper on the right */
+.paper {
+  width: 320px;
+  max-width: 100%;
+  padding: 24px 24px 14px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+.paperHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  padding-bottom: 14px;
+}
+.paperHead strong {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 600;
+}
+.paperHead span {
+  color: var(--color-ink-2);
+  font-size: 14px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--color-line-2);
+  font-size: 16px;
+}
+.row > :last-child {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.tag {
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #e2f4ea;
+  color: #166443;
+  font-size: 14px;
+}
+.today {
+  background: #fff1d6;
+  color: #7a5200;
+}
+.meter {
+  height: 8px;
+  border-radius: 4px;
+  background: #e3eeff;
+  margin-bottom: 12px;
+}
+.meter div {
+  height: 8px;
+  border-radius: 4px;
+  background: #1f4e9c;
+}
+
+@keyframes tear {
+  0% {
+    transform: none;
+    opacity: 1;
+  }
+  25% {
+    transform: rotate(-5deg) translateY(6px);
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(16deg) translate(70px, 560px);
+    opacity: 0;
+  }
+}
+@keyframes arrive {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .torn {
+    display: none;
+  }
+}

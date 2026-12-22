@@ -1,0 +1,380 @@
+@import "tailwindcss";
+
+@theme static {
+  --color-ink: #14212b;
+  --color-ink-2: #4a5866;
+  --color-teal: #00626f;
+  --color-teal-dark: #004b55;
+  --color-panel: #0d3b41;
+  --color-deep: #092c31;
+  --color-panel-ink: #b9d0d0;
+  --color-cream: #fbf7ef;
+  --color-coral: #fe4b60; /* the logo only */
+  --color-amber: #ffb54d;
+  --color-butter: #ffedc4;
+  --color-peach: #ffe3d3;
+  --color-lilac: #ece8ff;
+  --color-violet: #d9d0ff;
+  --color-mint: #dcf1e4;
+  --color-sky: #d9e7ff;
+  --color-blush: #ffdfe0;
+  --color-ice: #dcecee;
+  --color-lime: #e6f0c0;
+  --color-mist: #f3f5f6;
+  --color-line: #cfd5da;
+  --color-line-2: #e4e7eb;
+}
+
+@theme inline {
+  /* Figtree has no ₦, so that one character comes from Bricolage Grotesque. */
+  --font-sans: var(--font-naira), var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-naira), var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  /* Keeps things clear of the floating bar. On the page rather than the whole window, or moving
+     focus into the bar itself would scroll the page. */
+  :is(main, footer) :is([id], a, button, summary, input) {
+    scroll-margin-top: 108px;
+  }
+  body {
+    background: #ffffff;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  button,
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 3px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-amber);
+  }
+  input[type="range"] {
+    width: 100%;
+    height: 44px;
+    margin: 0;
+    accent-color: var(--color-teal);
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* Page frame */
+  .section {
+    padding: 96px clamp(20px, 5vw, 80px);
+  }
+  .hero {
+    padding-top: 148px;
+  }
+  .wrap {
+    max-width: 1240px;
+    margin-inline: auto;
+  }
+  @media (max-width: 760px) {
+    .section {
+      padding-block: 72px;
+    }
+    .hero {
+      padding-top: 132px;
+    }
+  }
+
+  /* Type */
+  .display,
+  .h1,
+  .h2,
+  .h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+  .h1 {
+    font-size: clamp(40px, 4.6vw, 72px);
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+  .h2 {
+    font-size: clamp(29px, 3.1vw, 48px);
+    line-height: 1.04;
+    letter-spacing: -0.03em;
+  }
+  .h3 {
+    font-size: 24px;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+  .copy {
+    font-size: 17px;
+    line-height: 1.55;
+  }
+  .copy-small {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  /* Layout */
+  .head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px 64px;
+    margin-bottom: 48px;
+  }
+  .split {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px 72px;
+  }
+  .stack {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    min-width: 0;
+  }
+
+  /* Buttons */
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding-inline: 24px;
+    border: 1.5px solid transparent;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+    transition:
+      background-color 0.15s,
+      color 0.15s,
+      scale 0.15s;
+  }
+  .button:active {
+    scale: 0.96;
+  }
+  .button-primary {
+    background: var(--color-teal);
+    color: #ffffff;
+  }
+  .button-primary:hover {
+    background: var(--color-teal-dark);
+  }
+  .button-outline {
+    border-color: var(--color-ink);
+    color: var(--color-ink);
+  }
+  .button-outline:hover {
+    background: var(--color-ink);
+    color: #ffffff;
+  }
+  .button-cream {
+    background: var(--color-cream);
+    color: var(--color-panel);
+  }
+  .button-cream:hover {
+    background: #ffffff;
+  }
+  .button-outline-light {
+    border-color: #5d8287;
+    color: var(--color-cream);
+  }
+  .button-outline-light:hover {
+    background: #17525a;
+  }
+  .button-small {
+    min-height: 44px;
+    padding-inline: 22px;
+    white-space: nowrap;
+  }
+
+  /* Pictures of the product */
+  .screen {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    outline: 1px solid rgb(9 44 49 / 0.16);
+  }
+  .crop {
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    outline: 1px solid rgb(9 44 49 / 0.16);
+    background: var(--color-mist);
+  }
+  .crop img {
+    position: absolute;
+    max-width: none;
+    height: auto;
+  }
+  .handset {
+    width: min(272px, 100%);
+    padding: 5px;
+    border-radius: 15% / 7%;
+    background: #0b1416;
+  }
+  .handset img {
+    width: 100%;
+    height: auto;
+    border-radius: 14% / 6.4%;
+  }
+
+  /* A row of choices */
+  .segmented {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 6px;
+    border-radius: 40px;
+  }
+  .segmented button,
+  .option {
+    min-height: 46px;
+    padding-inline: 20px;
+    border-radius: 40px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  /* Everything in this product */
+  .features {
+    columns: 3 280px;
+    column-gap: 56px;
+  }
+  .features li {
+    break-inside: avoid;
+    padding-bottom: 28px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .features strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  /* Questions */
+  .questions {
+    border-bottom: 1px solid var(--color-line);
+  }
+  .questions details {
+    border-top: 1px solid var(--color-line);
+    padding-block: 20px;
+  }
+  .questions summary {
+    min-height: 28px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  /* A line of steps joined by a rule */
+  .steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 36px 44px;
+    overflow-x: clip;
+  }
+  .steps li {
+    position: relative;
+    padding-top: 34px;
+  }
+  .steps li::before {
+    content: "";
+    position: absolute;
+    top: 8px;
+    left: 0;
+    right: -44px;
+    height: 2px;
+    background: var(--step);
+    /* page-motion.tsx draws the line by taking --draw from 0 to 1. */
+    transform: scaleX(var(--draw, 1));
+    transform-origin: left;
+  }
+  .steps li:last-child::before {
+    right: 0;
+  }
+  .steps li::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--step);
+    transform: scale(min(1, var(--draw, 1) * 3));
+  }
+
+  /* Answers slide open in browsers that can do it, and just appear in the rest. */
+  .questions details {
+    interpolate-size: allow-keywords;
+  }
+  .questions details::details-content {
+    height: 0;
+    overflow: clip;
+    transition:
+      height 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+      content-visibility 0.35s allow-discrete;
+  }
+  .questions details[open]::details-content {
+    height: auto;
+  }
+
+  /* The first screen comes in straight away. It's CSS so it never waits for a script to load. */
+  .hero h1 {
+    animation: uncover 0.95s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .hero .copy {
+    animation: enter 0.8s 0.12s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .hero .copy ~ * {
+    animation: enter 0.8s 0.22s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+  .hero .head ~ *,
+  .hero .enter {
+    animation: enter 1.05s 0.3s cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  }
+}
+
+@keyframes uncover {
+  from {
+    transform: translateY(40px);
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(-10% -10% -25% -10%);
+  }
+}
+@keyframes enter {
+  from {
+    transform: translateY(56px);
+    opacity: 0;
+  }
+}
+
+/* Paper doesn't scroll. */
+@media print {
+  main * {
+    opacity: 1 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

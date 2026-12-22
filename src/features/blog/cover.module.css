@@ -1,0 +1,45 @@
+/* Sized from its own width, so the same cover works in a list and at the top of an article. */
+.cover {
+  container-type: inline-size;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3cqw;
+  height: 100%;
+  padding: 6cqw;
+}
+.marks {
+  width: 100%;
+  overflow: visible;
+}
+.mark {
+  fill: currentColor;
+  opacity: 0.16;
+  transition: translate 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: calc(var(--i) * 14ms);
+}
+.filled {
+  opacity: 1;
+}
+.fact {
+  font-family: var(--font-display);
+  font-size: calc(var(--fit) * 1cqw);
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -0.05em;
+  white-space: nowrap;
+}
+.caption {
+  margin-top: 1.6cqw;
+  font-size: max(15px, 3.6cqw);
+  line-height: 1.3;
+}
+
+/* The filled marks hop when you point at the card. */
+:global(.group):hover .filled {
+  translate: 0 -1.1px;
+}

@@ -1,0 +1,122 @@
+.body {
+  color: var(--color-ink-2);
+  font-size: 18px;
+  line-height: 1.65;
+}
+.body > * + * {
+  margin-top: 20px;
+}
+.body h2 {
+  margin-top: 60px;
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: clamp(26px, 2.4vw, 34px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.body h2:first-child {
+  margin-top: 0;
+}
+.body h3 {
+  margin-top: 34px;
+  color: var(--color-ink);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.body h3 + * {
+  margin-top: 8px;
+}
+.body strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.body a {
+  color: var(--color-teal);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.body a:hover {
+  text-decoration-thickness: 2px;
+}
+.body :is(ul, ol) {
+  padding-left: 24px;
+}
+.body ul {
+  list-style: disc;
+}
+.body ol {
+  list-style: decimal;
+}
+.body li + li {
+  margin-top: 10px;
+}
+.body li::marker {
+  color: var(--ink);
+}
+
+/* Something to say out loud. */
+.body blockquote {
+  padding: 20px 26px;
+  border-radius: 14px;
+  background: var(--tint);
+  color: var(--color-ink);
+}
+
+/* Tables scroll sideways inside their own box on a phone. */
+.table {
+  overflow-x: auto;
+}
+.table table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.table :is(th, td) {
+  padding: 13px 20px 13px 0;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+.table :is(th, td):last-child {
+  padding-right: 0;
+}
+.table th {
+  border-bottom: 2px solid var(--ink);
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.table td:first-child {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+.table :is(th, td)[style*="right"] {
+  text-align: right !important;
+}
+
+.note {
+  padding: 22px 26px;
+  border-radius: 14px;
+  background: var(--tint);
+  color: var(--color-ink);
+}
+.note > * + * {
+  margin-top: 10px;
+}
+
+/* Words to copy, on something that looks like paper. */
+.template {
+  padding: 22px 26px 26px;
+  border: 1.5px solid var(--color-line);
+  border-radius: 4px;
+  color: var(--color-ink);
+}
+.words > * + * {
+  margin-top: 14px;
+}

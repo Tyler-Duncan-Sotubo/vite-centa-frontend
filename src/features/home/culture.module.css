@@ -1,0 +1,50 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 44px;
+  margin-top: 72px;
+}
+.praise {
+  grid-area: 1 / 9 / auto / 13;
+  align-self: center;
+  padding-bottom: 56px;
+}
+.feed {
+  grid-area: 1 / 1 / auto / 9;
+}
+.chat {
+  grid-area: 2 / 1 / auto / 5;
+  align-self: center;
+  padding-top: 40px;
+}
+.messages {
+  position: relative;
+  grid-area: 2 / 5 / auto / 13;
+  margin-top: -64px;
+}
+.picture {
+  width: 100%;
+  border-radius: 16px;
+  /* Where the two pictures overlap, this leaves a clean edge between them. */
+  box-shadow: 0 0 0 14px var(--color-amber);
+}
+
+@media (max-width: 960px) {
+  .grid {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin-top: 48px;
+  }
+  .praise,
+  .chat {
+    align-self: auto;
+    padding: 0;
+  }
+  .chat {
+    margin-top: 24px;
+  }
+  .messages {
+    margin-top: 0;
+  }
+}

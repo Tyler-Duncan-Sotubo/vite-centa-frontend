@@ -1,0 +1,137 @@
+/* Three plans drawn as steps. Each block starts under the plan it belongs to and runs to the right,
+   because every plan above it has it too. */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 8px 14px 4px;
+}
+.badge {
+  min-height: 32px;
+}
+.badge span {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 30px;
+  background: var(--color-amber);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.price {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.035em;
+  line-height: 1;
+}
+.adds {
+  padding: 30px 32px 34px;
+  border-radius: 20px;
+}
+.adds h4 {
+  margin-bottom: 22px;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.adds ul {
+  display: grid;
+  gap: 22px 32px;
+  font-size: 16px;
+  line-height: 1.45;
+}
+.adds strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+}
+.adds a {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+.adds a:hover {
+  text-decoration-thickness: 2.5px;
+}
+.stops {
+  max-width: 30ch;
+  padding: 24px 28px 0 4px;
+  color: var(--color-ink-2);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.starterPlan {
+  grid-area: 1 / 1;
+}
+.growthPlan {
+  grid-area: 1 / 2;
+}
+.proPlan {
+  grid-area: 1 / 3;
+}
+.starterAdds {
+  grid-area: 2 / 1 / 3 / -1;
+  background: #e3efef;
+}
+.starterAdds ul {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.starterStops {
+  grid-area: 3 / 1;
+}
+.growthAdds {
+  grid-area: 3 / 2 / 4 / -1;
+  background: #a9cfd2;
+}
+.growthAdds ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.growthStops {
+  grid-area: 4 / 2;
+}
+.proAdds {
+  grid-area: 4 / 3;
+  background: var(--color-panel);
+  color: var(--color-cream);
+}
+
+@media (max-width: 860px) {
+  .steps {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .steps > * {
+    grid-area: auto;
+  }
+  .stops {
+    display: none;
+  }
+  .plan {
+    margin-top: 28px;
+  }
+  .starterPlan {
+    margin-top: 0;
+  }
+  .badge {
+    min-height: 0;
+  }
+  .starterAdds ul,
+  .growthAdds ul {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  }
+}
+@media (max-width: 520px) {
+  .adds {
+    padding: 26px 22px 28px;
+  }
+}
