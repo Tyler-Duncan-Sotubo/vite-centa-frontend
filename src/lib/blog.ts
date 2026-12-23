@@ -103,6 +103,9 @@ export const articlesOn = (topic: Topic) =>
 
 export const articleHref = (slug: string) => `/blog/${slug}`;
 
+/** The picture shown when an article is shared. */
+export const articlePicture = (slug: string) => `${articleHref(slug)}/share.png`;
+
 /** The next three on the same topic, going round to the start, so every article gets read. */
 export function readNext(article: Article): Article[] {
   const same = articlesOn(TOPICS[article.topic]);

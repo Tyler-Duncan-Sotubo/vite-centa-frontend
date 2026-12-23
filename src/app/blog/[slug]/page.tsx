@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { StructuredData } from "@/components/site/structured-data";
 import { ArticlePage } from "@/features/blog/article-page";
 import { TopicPage } from "@/features/blog/blog-list";
-import { ARTICLES, TOPIC_LIST, articleHref } from "@/lib/blog";
+import { ARTICLES, TOPIC_LIST, articleHref, articlePicture } from "@/lib/blog";
 import { articleFacts } from "@/lib/facts";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         locale: "en_NG",
         publishedTime: article.published,
         modifiedTime: article.updated ?? article.published,
-        images: ["/opengraph-image.jpg"],
+        images: [{ url: articlePicture(slug), width: 1200, height: 630 }],
       },
     };
   }
