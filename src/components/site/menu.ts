@@ -221,7 +221,7 @@ export const MENU: Record<MenuKey, { label: string; cards: MenuCard[] }> = {
           course("Discipline and Grievances"),
           course("Data Protection (NDPA)"),
         ],
-        more: { label: "See all 18 courses", href: `${PRODUCTS.learning.href}#courses` },
+        more: { label: "See all 24 courses", href: `${PRODUCTS.learning.href}#courses` },
       },
       {
         title: "Company",

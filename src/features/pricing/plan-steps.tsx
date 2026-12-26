@@ -18,7 +18,7 @@ const ADDS: Record<PlanKey, { title: string; features: Feature[]; stops?: string
       { name: "Time", detail: "Attendance, leave and rotas.", href: PRODUCTS.time.href },
       {
         name: "Learning",
-        detail: "18 ready-made courses to assign.",
+        detail: "24 ready-made courses to assign.",
         href: PRODUCTS.learning.href,
       },
       {

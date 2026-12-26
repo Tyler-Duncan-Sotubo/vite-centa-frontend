@@ -14,7 +14,7 @@ import { PRODUCTS } from "@/lib/products";
 export const metadata: Metadata = {
   title: "Staff training courses for Nigerian workplaces",
   description:
-    "18 ready-made courses on customer service, safety, data protection and managing people, written by Centa and included in every plan.",
+    "24 ready-made courses on customer service, safety, data protection and managing people, written by Centa and included in every plan.",
   alternates: { canonical: "/products/learning" },
 };
 
@@ -72,13 +72,18 @@ export default function LearningPage() {
 
       <Section id="courses">
         <SectionHead
-          title="18 courses, ready on the first day"
+          title="24 courses, ready on the first day"
           titleWidth={560}
           text="Give one to a person, a job role or the whole company. New starters can get theirs without you doing a thing."
           textWidth="42ch"
         />
         <CourseShelf />
         <Text className="mt-11" width="70ch">
+          Run a hotel, a supermarket, a car dealership, an estate agency, or a law or accounting
+          firm? Nigeria’s EFCC regulations say your staff must have money laundering training at
+          least once a year. There’s a course here for that.
+        </Text>
+        <Text className="mt-5" width="70ch">
           Run your shop on SalesCenta? There are four more courses for your till, sales and stock
           teams.
         </Text>
@@ -114,7 +119,7 @@ export default function LearningPage() {
         title="Everything in Learning"
         plan="Every course is in every plan."
         items={[
-          ["18 ready-made courses", "Written by Centa, with more on the way."],
+          ["24 ready-made courses", "Written by Centa, with more on the way."],
           ["Assign to anyone", "A person, a job role or the whole company."],
           ["New starters", "Given their courses automatically."],
           ["Due dates", "With reminders before and after."],
@@ -140,7 +145,7 @@ export default function LearningPage() {
           ],
           [
             "Are they right for Nigeria?",
-            "Yes. The compliance courses follow Nigerian law, and the stories are set in Nigerian workplaces.",
+            "Yes. The compliance courses follow Nigerian law, and most of the stories are set in Nigerian workplaces.",
           ],
           [
             "Can staff choose courses themselves?",
