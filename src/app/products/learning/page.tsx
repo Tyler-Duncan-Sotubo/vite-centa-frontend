@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import learn from "@/assets/screens/learn.webp";
 import lesson from "@/assets/screens/lesson.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { TryAndDemo } from "@/components/ui/cta";
 import { Screen } from "@/components/ui/media";
@@ -69,6 +70,8 @@ export default function LearningPage() {
           alt="A lesson slide: a wedding cake arrived three hours late, and two people apologise in different ways"
         />
       </Section>
+
+      <ProductFilm product="learning" />
 
       <Section id="courses">
         <SectionHead

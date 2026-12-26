@@ -1,17 +1,17 @@
 "use client";
 
-import type { ReactNode } from "react";
+import { type ReactNode, useState } from "react";
 
 type FilmProps = {
   src: string;
   /** What it's called when it's read out. */
   name: string;
-  /** What the play button is called, if the cover has its own words for it. */
+  /** Words on the cover, such as "Watch the film, 23 seconds". */
   label?: string;
   /** A .vtt file of what's said. */
   captions?: string;
-  playing: boolean;
-  onPlaying: (playing: boolean) => void;
+  /** Told when it starts, and when the cover comes back. */
+  onPlaying?: (playing: boolean) => void;
   /** Play button colours. */
   button?: string;
   className?: string;
@@ -30,14 +30,18 @@ const begin = (video: HTMLVideoElement | null) => {
 export function Film({
   src,
   name,
-  label = `Play ${name}`,
+  label,
   captions,
-  playing,
   onPlaying,
   button = "bg-teal text-white",
   className = "",
   children,
 }: FilmProps) {
+  const [playing, setPlaying] = useState(false);
+  const turn = (on: boolean) => {
+    setPlaying(on);
+    onPlaying?.(on);
+  };
   return (
     <div className={`relative aspect-video overflow-hidden rounded-[20px] bg-black ${className}`}>
       {playing ? (
@@ -47,7 +51,7 @@ export function Film({
           controls
           playsInline
           aria-label={name}
-          onEnded={() => onPlaying(false)}
+          onEnded={() => turn(false)}
           className="size-full"
         >
           {captions && <track kind="captions" src={captions} srcLang="en" label="English" />}
@@ -55,8 +59,8 @@ export function Film({
       ) : (
         <button
           type="button"
-          aria-label={label}
-          onClick={() => onPlaying(true)}
+          aria-label={label ?? `Play ${name}`}
+          onClick={() => turn(true)}
           className="group block size-full rounded-[20px] -outline-offset-[6px]"
         >
           {children}
@@ -68,6 +72,14 @@ export function Film({
               <path d="M0 0L30 17L0 34Z" fill="currentColor" />
             </svg>
           </span>
+          {label && (
+            <span
+              aria-hidden
+              className="absolute bottom-[5%] left-[4%] rounded-full bg-cream px-4 py-2 text-[15px] font-semibold text-deep max-[520px]:px-3 max-[520px]:py-1.5 max-[520px]:text-[14px]"
+            >
+              {label}
+            </span>
+          )}
         </button>
       )}
     </div>

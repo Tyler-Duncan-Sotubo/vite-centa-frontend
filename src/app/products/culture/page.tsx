@@ -4,6 +4,7 @@ import celebrations from "@/assets/screens/celebrations.webp";
 import feed from "@/assets/screens/feed.webp";
 import messages from "@/assets/screens/messages.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { ProductHero } from "@/components/site/product-hero";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { Crop, Screen } from "@/components/ui/media";
@@ -39,6 +40,8 @@ export default function CulturePage() {
           />
         </div>
       </ProductHero>
+
+      <ProductFilm product="culture" />
 
       <Section id="shoutouts">
         <SectionHead

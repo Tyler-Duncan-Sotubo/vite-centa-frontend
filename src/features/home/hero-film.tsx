@@ -7,7 +7,6 @@ import home from "@/assets/screens/home.webp";
 import { Film } from "@/components/ui/film";
 import { Handset, Screen } from "@/components/ui/media";
 
-const LABEL = "Watch the film, 48 seconds";
 const AWAY = { x: 260, rotate: 14 };
 
 /** The main film, with the dashboard as its cover. The phone swings in over one corner, and leaves when it plays. */
@@ -19,8 +18,7 @@ export function HeroFilm() {
         src="/videos/centahr-film.mp4"
         captions="/videos/centahr-film.vtt"
         name="The CentaHR film"
-        label={LABEL}
-        playing={playing}
+        label="Watch the film, 48 seconds"
         onPlaying={setPlaying}
         button="bg-amber text-deep"
       >
@@ -31,12 +29,6 @@ export function HeroFilm() {
           sizes="(max-width: 1023px) 92vw, 700px"
           className="size-full object-cover object-top"
         />
-        <span
-          aria-hidden
-          className="absolute bottom-[5%] left-[4%] rounded-full bg-cream px-4 py-2 text-[15px] font-semibold text-deep max-[520px]:px-3 max-[520px]:py-1.5 max-[520px]:text-[14px]"
-        >
-          {LABEL}
-        </span>
       </Film>
       <AnimatePresence>
         {!playing && (
