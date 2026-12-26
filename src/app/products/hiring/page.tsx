@@ -3,6 +3,7 @@ import board from "@/assets/screens/hiring-board.webp";
 import interviews from "@/assets/screens/interviews.webp";
 import offers from "@/assets/screens/offers.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { TryAndDemo } from "@/components/ui/cta";
 import { Crop, Screen } from "@/components/ui/media";
@@ -41,6 +42,8 @@ export default function HiringPage() {
           </div>
         </div>
       </section>
+
+      <ProductFilm product="hiring" />
 
       <Section id="hire">
         <SectionHead

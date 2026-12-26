@@ -5,6 +5,7 @@ import history from "@/assets/screens/payroll-history.webp";
 import payroll from "@/assets/screens/payroll.webp";
 import remittances from "@/assets/screens/remittances.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { ProductHero } from "@/components/site/product-hero";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { Crop, Handset, Screen } from "@/components/ui/media";
@@ -59,6 +60,8 @@ export default function PayrollPage() {
           />
         </div>
       </ProductHero>
+
+      <ProductFilm product="pay" />
 
       <Section bg="var(--color-panel)">
         <SectionHead

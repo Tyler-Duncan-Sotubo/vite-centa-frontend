@@ -6,6 +6,7 @@ import leave from "@/assets/screens/leave.webp";
 import rota from "@/assets/screens/rota.webp";
 import timesheet from "@/assets/screens/timesheet.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { ProductHero } from "@/components/site/product-hero";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { Crop, Handset, Screen } from "@/components/ui/media";
@@ -62,6 +63,8 @@ export default function TimePage() {
       >
         <ClockInDay />
       </ProductHero>
+
+      <ProductFilm product="time" />
 
       <Section id="attendance">
         <SectionHead

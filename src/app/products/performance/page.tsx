@@ -3,6 +3,7 @@ import kpis from "@/assets/screens/kpis.webp";
 import objectives from "@/assets/screens/objectives.webp";
 import oneOnOne from "@/assets/screens/one-on-one.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { ProductHero } from "@/components/site/product-hero";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { Crop, Screen } from "@/components/ui/media";
@@ -57,6 +58,8 @@ export default function PerformancePage() {
       >
         <Year />
       </ProductHero>
+
+      <ProductFilm product="growth" />
 
       <Section id="one-on-ones">
         <SectionHead

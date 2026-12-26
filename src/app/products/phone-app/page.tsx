@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import claims from "@/assets/phone/claims.webp";
 import timesheet from "@/assets/phone/timesheet.webp";
 import { Closing } from "@/components/site/closing";
+import { ProductFilm } from "@/components/site/product-film";
 import { ProductHero } from "@/components/site/product-hero";
 import { Faq, Features, Related } from "@/components/site/product-parts";
 import { Handset } from "@/components/ui/media";
@@ -77,6 +78,8 @@ export default function PhoneAppPage() {
       >
         <PhonesByRole />
       </ProductHero>
+
+      <ProductFilm product="app" />
 
       <Section id="monday">
         <div className="split items-start">
