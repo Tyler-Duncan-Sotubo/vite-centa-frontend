@@ -5,6 +5,7 @@ import { MotionProvider } from "@/components/motion/provider";
 import { Footer } from "@/components/site/footer";
 import { Header } from "@/components/site/header";
 import { LinkScroll } from "@/components/site/link-scroll";
+import { SignupSource } from "@/components/site/signup-source";
 import { DESCRIPTION, SITE_URL } from "@/lib/site";
 import { fontVariables } from "./fonts";
 import "./globals.css";
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <Footer />
         </MotionProvider>
         <LinkScroll />
+        <SignupSource />
         <PageMotion />
       </body>
     </html>
