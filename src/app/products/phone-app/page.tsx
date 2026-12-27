@@ -40,7 +40,8 @@ const WHERE = [
       "Clocking in and timesheets",
       "Leave, claims and salary advances",
       "Payslips and benefits",
-      "Tasks, feedback and appraisals",
+      "Chat, the feed and shoutouts",
+      "Courses, tasks, feedback and appraisals",
       "Approvals and team attendance",
       "The rota, org chart and assets",
     ],
@@ -51,7 +52,6 @@ const WHERE = [
       "Setting up and running payroll",
       "Hiring, interviews and offers",
       "Uploading your staff list",
-      "Company chat, until the next app update",
       "Reports and downloads",
       "Settings and permissions",
     ],
@@ -168,6 +168,9 @@ export default function PhoneAppPage() {
           ["Benefits and assets", "What you have and what you can ask for."],
           ["Tasks and appraisals", "Your goals and reviews."],
           ["Announcements", "Company news, wherever you work."],
+          ["Chat", "One person, or a group."],
+          ["The feed", "Posts, shoutouts and birthdays."],
+          ["Courses", "A few minutes at a time."],
           ["Approvals", "For managers, in one list."],
           ["Hand over approvals", "Pass them on while you’re away."],
           ["Notifications", "When something needs you."],
@@ -189,7 +192,7 @@ export default function PhoneAppPage() {
           ],
           [
             "Is chat in the app?",
-            "It’s on the web today and comes to the app with the next update.",
+            "Yes. Message one person or a group from the app or the web, and carry on where you left off.",
           ],
         ]}
       />

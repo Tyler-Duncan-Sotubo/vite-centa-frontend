@@ -122,7 +122,7 @@ export default function RestaurantsPage() {
         items={[
           [
             "Can it handle night shifts?",
-            "Not past midnight yet. A shift has to start and finish on the same day, so mornings, afternoons and evenings work, and overnight shifts don’t.",
+            "Yes. A shift can run past midnight, like 10pm to 6am. It counts on the day it starts, and people clock out the next morning.",
           ],
           [
             "We open on public holidays. Can people clock in?",

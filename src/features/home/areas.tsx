@@ -62,7 +62,7 @@ const AREAS: Area[] = [
     points: [
       "Applications from your careers page",
       "Interviews on your calendar, with scorecards",
-      "Offer letters signed online",
+      "Offer letters signed and sent back from one link",
     ],
     link: "See hiring",
     src: board,

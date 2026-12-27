@@ -22,7 +22,7 @@ const STAGES = [
   {
     when: "Days 14, 18 and 20",
     title: "We remind you",
-    text: "Add a billing email and we’ll write a week, three days and one day before the end.",
+    text: "We’ll write to you a week, three days and one day before the end.",
     dot: "bg-amber",
   },
   {
