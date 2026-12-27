@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { test } from "node:test";
+import { arrivalFrom, withArrival } from "./arrival.ts";
 import { ARTICLES, TOPIC_LIST, readNext } from "./blog.ts";
 import { clockIn, hoursAhead } from "./clock.ts";
 import { checkContact, toBackend } from "./contact.ts";
@@ -299,4 +300,31 @@ test("what search engines read about us matches the site", () => {
   const [facts, trail] = articleFacts(ARTICLES[0]) as Record<string, unknown>[];
   assert.equal(facts.headline, ARTICLES[0].title);
   assert.equal((trail.itemListElement as unknown[]).length, 3);
+});
+
+test("a sign-up link says which ad or link brought the visitor", () => {
+  const ad = arrivalFrom(
+    "https://centahr.com/pricing?utm_source=google&utm_medium=cpc&utm_campaign=payroll&gclid=Cj0abc&secret=x",
+    "https://www.google.com/search",
+  );
+  assert.deepEqual(ad, {
+    utm_source: "google",
+    utm_medium: "cpc",
+    utm_campaign: "payroll",
+    // The click's own ID is left behind: only that there was one matters.
+    gclid: "1",
+    via: "google.com",
+    page: "/pricing",
+  });
+  const link = new URL(withArrival("https://app.centahr.com/signup", ad));
+  assert.equal(link.origin + link.pathname, "https://app.centahr.com/signup");
+  assert.deepEqual(Object.fromEntries(link.searchParams), ad);
+});
+
+test("a visit nobody sent, or from the site itself, names no sender", () => {
+  assert.deepEqual(arrivalFrom("https://centahr.com/", ""), { page: "/" });
+  assert.deepEqual(arrivalFrom("https://centahr.com/blog", "https://www.centahr.com/"), { page: "/blog" });
+  const long = arrivalFrom(`https://centahr.com/?utm_campaign=${"a".repeat(500)}`, "not an address");
+  assert.equal(long.utm_campaign.length, 100);
+  assert.equal(long.via, undefined);
 });
