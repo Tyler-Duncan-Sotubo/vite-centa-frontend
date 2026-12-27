@@ -154,7 +154,7 @@ export default function CulturePage() {
           ],
           [
             "Is chat in the phone app?",
-            "It’s on the web today and comes to iPhone and Android with the next app update.",
+            "Yes. Chat is in the app for iPhone and Android, and on the web.",
           ],
           [
             "Who can post in the feed?",

@@ -79,7 +79,7 @@ export default function HiringPage() {
             <H2 width={560}>Offers they can sign from their phone</H2>
             <Text color={tintInk}>
               Start from your own letter. CentaHR fills in the name, job, pay and start date, then
-              sends it to be signed online.
+              emails one link to read it, sign it and send it back.
             </Text>
             <div className="w-full">
               <Crop
@@ -106,7 +106,7 @@ export default function HiringPage() {
           ["Scorecards", "The same questions for every candidate."],
           ["Email templates", "For the messages you send most."],
           ["Offer letters", "From your own template."],
-          ["Online signing", "See when an offer is sent and signed."],
+          ["Offer tracking", "See when an offer is sent and signed."],
           ["Candidate messages", "Write to someone from their own page."],
         ]}
       />
