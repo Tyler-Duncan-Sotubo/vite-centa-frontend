@@ -12,6 +12,81 @@ import {
 
 export const PEOPLE: Entry[] = [
   {
+    slug: "best-hr-software-nigeria",
+    title: "Best HR software in Nigeria in 2027: eight compared, with prices",
+    description:
+      "Eight HR and payroll systems for Nigerian companies in 2027: who each one suits, what its website says it costs, and what to ask before you pay.",
+    answer:
+      "There’s no single best one. Look at CentaHR for shifts, pay and training together, BizEdge for a low price in naira, SeamlessHR for detailed appraisals and Workpay for several countries. We make CentaHR, so test any of them with your own payslips.",
+    published: "2026-12-28",
+    cover: {
+      fact: "8 systems",
+      caption: "compared, and one of them is ours",
+      marks: { squares: 8, columns: 4, filled: [1] },
+    },
+    product: {
+      key: "pay",
+      text: "CentaHR’s trial is 21 days with every module switched on, so you can run last month’s payroll and check our sums.",
+    },
+    sources: [
+      ["BizEdge, plans", "https://bizedgeapp.com/pricing"],
+      ["NotchHR, plans", "https://notchhr.io/pricing/"],
+      ["PaidHR, plans", "https://www.paidhr.com/pricing"],
+      ["PaidHR, home page", "https://www.paidhr.com/"],
+      ["SeamlessHR, plans", "https://seamlesshr.com/pricing/"],
+      ["SeamlessHR, home page", "https://seamlesshr.com/"],
+      ["SoftSUITE, plans", "https://www.softsuite.com/pricing"],
+      ["SoftSUITE, home page", "https://www.softsuite.com/"],
+      ["Talstack, plans", "https://www.talstack.com/pricing"],
+      ["Workpay, plans", "https://www.myworkpay.com/pricing"],
+      ["Workpay, home page", "https://www.myworkpay.com/"],
+    ],
+  },
+  {
+    slug: "anti-money-laundering-training-nigeria",
+    title: "Anti-money laundering training in Nigeria: who has to do it",
+    description:
+      "SCUML training requirements in plain English: which businesses are covered, the yearly training rule, what it must include, the 31 March deadline and fines.",
+    answer:
+      "If you run a hotel, supermarket, car dealership, estate agency, law or accounting firm, or another business on SCUML’s list, every employee needs training at least once a year. You also send your training programme to SCUML by 31 March.",
+    published: "2026-12-28",
+    cover: {
+      fact: "Once a year",
+      caption: "for every employee, at least",
+      marks: { squares: 12, columns: 6, filled: [3] },
+    },
+    product: {
+      key: "learning",
+      text: "CentaHR has a money laundering course written for these businesses. Assign it to everyone, and see who has finished and who’s late.",
+    },
+    sources: [
+      ["EFCC Regulations 2024 for businesses and professions outside banking (S.I. 39)", "https://scuml.efcc.gov.ng/wp-content/uploads/2024/11/EFCC-SCUML-Anti-Money-Regulation.pdf"],
+      ["Money Laundering (Prevention and Prohibition) Act 2022", "https://scuml.efcc.gov.ng/wp-content/uploads/2022/05/MONEY-LAUNDERING-publication.pdf"],
+      ["SCUML, laws and regulations", "https://scuml.efcc.gov.ng/laws-regulations/"],
+      ["SCUML, frequently asked questions", "https://scuml.efcc.gov.ng/faqs/"],
+    ],
+  },
+  {
+    slug: "kpi-examples-for-employees",
+    title: "KPI examples for employees, by job",
+    searchTitle: "KPI examples for employees, by job, with targets",
+    description:
+      "KPI examples for sales, shops, hotels, drivers, accounts, HR and more, each with a target to start from, plus a template and the mistakes to avoid.",
+    answer:
+      "A good KPI is a number the person can change, that you already record, with a target and a date. Give each person two or three. For a cashier, that could be days the till balanced. For an accounts officer, money owed for more than 60 days.",
+    published: "2026-12-28",
+    cover: {
+      fact: "2 or 3",
+      caption: "KPIs for each person is enough",
+      marks: { squares: 10, columns: 5, filled: [1, 2, 3] },
+    },
+    product: {
+      key: "growth",
+      text: "In CentaHR each KPI has a starting figure, a target and a status, so you can see who’s on track before the appraisal.",
+    },
+    sources: [],
+  },
+  {
     slug: "hr-software-nigeria",
     title: "How to choose HR software in Nigeria, with a checklist to copy",
     description:
