@@ -28,7 +28,7 @@ export default function PricingPage() {
           ],
           [
             "When does the minimum stop mattering?",
-            "From 19 people on Starter, and from 24 on Growth or Pro. Below that you pay the plan’s minimum: ₦15,000, ₦35,000 or ₦60,000 a month.",
+            "From 19 people on Starter, 14 on Growth and 16 on Pro. Below that you pay the plan’s minimum: ₦15,000, ₦20,000 or ₦40,000 a month.",
           ],
           [
             "How do I pay?",

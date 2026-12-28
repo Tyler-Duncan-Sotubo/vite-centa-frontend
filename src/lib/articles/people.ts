@@ -19,10 +19,11 @@ export const PEOPLE: Entry[] = [
     answer:
       "Put three of last month’s payslips through a trial and compare every line with what you paid. Then get the monthly price for your team in writing, including any minimum bill, and watch three of your staff use it on their own phones. If all three go well, you’ve found it.",
     published: "2026-12-22",
+    updated: "2026-12-28",
     cover: {
-      fact: "₦7,000 each",
-      caption: "for a team of five, on a ₦35,000 minimum bill",
-      marks: { bars: [7_000, 3_500, 1_750, 1_500] },
+      fact: "₦4,000 each",
+      caption: "for a team of five, on a ₦20,000 minimum bill",
+      marks: { bars: [4_000, 2_000, 1_500, 1_500] },
     },
     product: {
       key: "pay",

@@ -1,8 +1,8 @@
 /** Mirrors the backend's subscription rules. Change both together. */
 export const PLANS = {
   starter: { name: "Starter", each: 800, minimum: 15_000 },
-  growth: { name: "Growth", each: 1_500, minimum: 35_000 },
-  pro: { name: "Pro", each: 2_500, minimum: 60_000 },
+  growth: { name: "Growth", each: 1_500, minimum: 20_000 },
+  pro: { name: "Pro", each: 2_500, minimum: 40_000 },
 } as const;
 
 export type PlanKey = keyof typeof PLANS;
