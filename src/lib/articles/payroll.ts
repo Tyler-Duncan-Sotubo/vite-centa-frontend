@@ -1,5 +1,6 @@
 import type { Entry } from "../blog.ts";
 import {
+  COMPENSATION_ACT,
   JRB_GUIDELINES,
   LABOUR_ACT,
   MINIMUM_WAGE,
@@ -14,6 +15,55 @@ import {
 } from "./shared.ts";
 
 export const PAYROLL: Entry[] = [
+  {
+    slug: "paye-annual-return-nigeria",
+    title: "PAYE annual return in Nigeria: how to file for 2026",
+    description:
+      "How employers file the PAYE annual return for 2026: the 31 January deadline, what goes in it for each person, how to match your numbers, and late penalties.",
+    answer:
+      "Every employer files a yearly PAYE return by 31 January, showing each person’s gross pay, deductions, net pay and tax for the year before. In 2027 that’s a Sunday, so file by Friday 29 January, with each state where your staff live.",
+    published: "2026-12-28",
+    cover: {
+      fact: "31 January",
+      caption: "is a Sunday, so file by the 29th",
+      marks: { squares: 31, columns: 7, filled: [29, 31], skip: 4 },
+    },
+    product: {
+      key: "pay",
+      text: "CentaHR keeps a PAYE file for every month you’ve paid, a year to date report for each person, and a list of who’s missing a tax number.",
+    },
+    sources: [
+      TAX_ADMINISTRATION_ACT,
+      ["Premium Times, on how Lagos wants annual returns filed", "https://www.premiumtimesng.com/business/business-news/849956-lirs-demands-31-january-deadline-for-employers-annual-tax-returns-filing.html"],
+      ["Peoples Gazette, on the 2026 extension in Lagos", "https://gazettengr.com/lirs-extends-deadline-for-employers-to-file-annual-tax-returns-to-february-7/"],
+      PWC_INCOME,
+    ],
+  },
+  {
+    slug: "salary-increase-letter-nigeria",
+    title: "Salary increase letter, and how to run a pay review",
+    searchTitle: "Salary increase letter sample, and how to run a pay review",
+    description:
+      "A salary increment letter sample to copy, one for when the answer is no, and a simple way to run a fair pay review, with what a rise really costs you.",
+    answer:
+      "Say how much, from when, why, how the new pay is split, and that the rest of the contract stays the same. Give it to the person before payday, and within a month of the change. A ₦20,000 rise costs you about ₦21,900 with pension and NSITF.",
+    published: "2026-12-28",
+    cover: {
+      fact: "₦21,900",
+      caption: "what a ₦20,000 rise costs you a month",
+      marks: { bars: [200, 220] },
+    },
+    product: {
+      key: "pay",
+      text: "In CentaHR you set the new salary and the date it starts, and the next payroll uses it. The variance report shows what changed since last month.",
+    },
+    sources: [
+      LABOUR_ACT,
+      PENSION_ACT,
+      COMPENSATION_ACT,
+      ["ThisDay, on the 2027 minimum wage review", "https://www.thisdaylive.com/2026/10/16/minimum-wage-review-due-in-june-2027-fg-tells-labour/"],
+    ],
+  },
   {
     slug: "paye-calculation-nigeria",
     title: "PAYE in Nigeria 2026: the tax bands, with five salaries worked out",

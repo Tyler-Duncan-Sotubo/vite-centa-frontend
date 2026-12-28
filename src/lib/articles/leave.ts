@@ -1,5 +1,6 @@
 import type { Entry } from "../blog.ts";
 import {
+  CONSTITUTION,
   COMPENSATION_ACT,
   DATA_PROTECTION_ACT,
   DISABILITY_ACT,
@@ -10,6 +11,54 @@ import {
 } from "./shared.ts";
 
 export const LEAVE: Entry[] = [
+  {
+    slug: "election-day-nigeria-employers",
+    title: "Election days 2027: what employers in Nigeria should plan for",
+    description:
+      "Is election day a public holiday in Nigeria? What to plan for 16 January and 6 February 2027: opening hours, staff who travel to vote, pay and movement.",
+    answer:
+      "Nigeria votes on Saturday 16 January and Saturday 6 February 2027. Neither day is automatically a public holiday, but police have stopped vehicles until 6pm at past elections. If you open on Saturdays, plan to close or open late, and tell staff now.",
+    published: "2026-12-28",
+    cover: {
+      fact: "16 January",
+      caption: "and 6 February, both Saturdays",
+      marks: { squares: 31, columns: 7, filled: [16], skip: 4 },
+    },
+    product: {
+      key: "time",
+      text: "In CentaHR you can change the rota for both Saturdays, block the dates you can’t spare anyone, and send one announcement to every branch.",
+    },
+    sources: [
+      ["INEC, election calendar", "https://inecnigeria.org/elections/calendar"],
+      ["Electoral Act 2026", "https://placng.org/i/wp-content/uploads/2026/03/ElectoralAct2026.pdf"],
+      ["ThisDay, on the 2023 election movement order", "https://www.thisdaylive.com/2023/02/23/polls-dont-test-our-resolve-ig-warns-mischief-makers-orders-movement-restriction-on-election-day/"],
+      LABOUR_ACT,
+    ],
+  },
+  {
+    slug: "ramadan-working-hours-nigeria",
+    title: "Ramadan at work in Nigeria: hours, breaks and shifts",
+    description:
+      "Ramadan working hours in Nigeria for 2027: what the law says about breaks, changes that help people who fast, a fair shift rota, and a message to send.",
+    answer:
+      "Ramadan 2027 is expected from around Monday 8 February. We found no law that sets shorter hours for private companies, so agree changes with your team: an earlier start, hard work in the morning, a break at sunset, and the same choice for everyone.",
+    published: "2026-12-28",
+    cover: {
+      fact: "8 February",
+      caption: "when Ramadan is expected to begin",
+      marks: { squares: 28, columns: 7, filled: range(8, 28) },
+    },
+    product: {
+      key: "time",
+      text: "In CentaHR you can add shifts for the month, plan the rota weeks ahead, and people see their new times on their phones.",
+    },
+    sources: [
+      LABOUR_ACT,
+      CONSTITUTION,
+      ["Wego, expected Ramadan dates in Nigeria", "https://blog.wego.com/ramadan-in-nigeria/"],
+      ["TheStar, on Jigawa’s Ramadan hours in 2026", "https://www.thestar.ng/ramadan-jigawa-approves-shorter-working-hours-for-workers/"],
+    ],
+  },
   {
     slug: "maternity-leave-nigeria",
     title: "Maternity leave in Nigeria: how many weeks, and how much pay",
