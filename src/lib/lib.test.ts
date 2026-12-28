@@ -38,13 +38,14 @@ test("no salary, no deductions", () => {
   assert.deepEqual(payslip(0), { gross: 0, paye: 0, pension: 0, nhf: 0, net: 0 });
 });
 
-test("the minimum stops mattering at 19 people on Starter and 24 on Growth and Pro", () => {
+test("the minimum stops mattering at 19 people on Starter, 14 on Growth and 16 on Pro", () => {
   assert.equal(monthlyPrice("starter", 18), 15_000);
   assert.equal(monthlyPrice("starter", 19), 15_200);
-  assert.equal(monthlyPrice("growth", 23), 35_000);
-  assert.equal(monthlyPrice("growth", 24), 36_000);
-  assert.equal(monthlyPrice("pro", 24), 60_000);
-  assert.equal(monthlyPrice("pro", 25), 62_500);
+  assert.equal(monthlyPrice("growth", 13), 20_000);
+  assert.equal(monthlyPrice("growth", 14), 21_000);
+  assert.equal(monthlyPrice("pro", 15), 40_000);
+  assert.equal(monthlyPrice("pro", 16), 40_000);
+  assert.equal(monthlyPrice("pro", 17), 42_500);
 });
 
 test("a yearly bill charges ten months", () => {
