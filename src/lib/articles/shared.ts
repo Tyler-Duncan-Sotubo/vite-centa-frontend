@@ -64,7 +64,3 @@ export const HIV_ACT: Source = [
   "Southern Africa Litigation Centre, on the HIV and AIDS (Anti-Discrimination) Act 2014",
   "https://www.southernafricalitigationcentre.org/wp-content/uploads/2020/01/Booklet_Web-version-singles_view-only_v5.pdf",
 ];
-
-/** 1, 2, 3 and so on, for the squares on a cover. */
-export const range = (from: number, to: number) =>
-  Array.from({ length: to - from + 1 }, (_, i) => from + i);

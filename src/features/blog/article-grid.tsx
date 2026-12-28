@@ -15,7 +15,15 @@ function Card({ article, wide, level: Heading, className }: CardProps) {
       data-rise
       className={`group relative flex flex-col gap-x-14 gap-y-5 ${wide ? "lg:flex-row lg:items-center" : ""} ${className}`}
     >
-      <Cover article={article} className={`aspect-[4/3] ${wide ? "lg:w-1/2" : ""}`} />
+      <Cover
+        article={article}
+        sizes={
+          wide
+            ? "(max-width: 1024px) 92vw, 620px"
+            : "(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 400px"
+        }
+        className={wide ? "lg:w-1/2" : ""}
+      />
       <div className={`flex flex-col items-start gap-2.5 ${wide ? "lg:w-1/2" : ""}`}>
         <Heading className={wide ? "h2" : "h3"}>
           <Link

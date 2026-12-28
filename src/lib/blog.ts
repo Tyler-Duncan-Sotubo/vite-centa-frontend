@@ -5,8 +5,8 @@ import { PEOPLE } from "./articles/people.ts";
 import type { ProductKey } from "./products.ts";
 
 /**
- * Every article on the blog. To add one: write src/content/blog/<slug>.mdx, then describe it in
- * its topic's file in ./articles. The first three in each file are the ones the front page shows.
+ * Every article on the blog. To add one: write src/content/blog/<slug>.mdx, add its photo at
+ * src/assets/blog/<slug>.jpg, then describe it in its topic's file in ./articles. The first three in each file are the ones the front page shows.
  * Name and title it the way someone would search for it. The list, topic pages, sitemap and
  * "Read next" all follow.
  */
@@ -19,7 +19,7 @@ export type Topic = {
   /** The topic page's heading, which is also its title in search results. */
   title: string;
   text: string;
-  /** Cover and page background, and the text colour that reads well on it. */
+  /** Page background, and the text colour that reads well on it. */
   tint: string;
   tintInk: string;
 };
@@ -61,12 +61,6 @@ export const TOPICS: Record<TopicKey, Topic> = {
 
 export const TOPIC_LIST = Object.values(TOPICS);
 
-/** The small drawing on a cover. It shows something true from the article. */
-export type Marks =
-  | { bars: number[] }
-  /** Squares in rows, with the ones that matter filled in, counting from 1. */
-  | { squares: number; columns: number; filled: number[]; skip?: number };
-
 export type Article = {
   slug: string;
   topic: TopicKey;
@@ -79,7 +73,11 @@ export type Article = {
   answer: string;
   published: string;
   updated?: string;
-  cover: { fact: string; caption: string; marks: Marks };
+  /**
+   * The picture at the top, kept in src/assets/blog/<slug>.jpg at 1200 × 900. All of them come from
+   * Unsplash under its free licence. `id` is the photo's name on images.unsplash.com.
+   */
+  photo: { id: string; alt: string };
   product: { key: ProductKey; text: string };
   sources: [name: string, href: string][];
 };
@@ -104,7 +102,7 @@ export const articlesOn = (topic: Topic) =>
 export const articleHref = (slug: string) => `/blog/${slug}`;
 
 /** The picture shown when an article is shared. */
-export const articlePicture = (slug: string) => `${articleHref(slug)}/share.png`;
+export const articlePicture = (slug: string) => `${articleHref(slug)}/share.jpg`;
 
 /** The next three on the same topic, going round to the start, so every article gets read. */
 export function readNext(article: Article): Article[] {

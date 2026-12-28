@@ -1,8 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
 import { ImageResponse } from "next/og";
+import sharp from "sharp";
 import { type Article, TOPICS } from "@/lib/blog";
-import { HEIGHT, WIDTH, shapes } from "./marks";
 
 export const SHARE_SIZE = { width: 1200, height: 630 };
 
@@ -24,14 +24,15 @@ const name = {
   letterSpacing: "-0.045em",
 } as const;
 
-/** An article's picture for shared links: its title, beside its cover drawn large. */
-export async function sharePicture({ title, topic, cover }: Article) {
-  const { tint, tintInk } = TOPICS[topic];
-  const marks = shapes(cover.marks);
-  // A long row runs a little past the drawing's own width, and would be cut off here.
-  const across = Math.max(WIDTH, ...marks.map(({ x, width }) => x + width));
-  const wide = 344;
-  return new ImageResponse(
+const photo = async (slug: string) => {
+  const file = await readFile(join(process.cwd(), "src/assets/blog", `${slug}.jpg`));
+  return `data:image/jpeg;base64,${file.toString("base64")}`;
+};
+
+/** An article's picture for shared links: its title, beside its photo. */
+export async function sharePicture({ slug, title, topic }: Article) {
+  const { tint } = TOPICS[topic];
+  const picture = new ImageResponse(
     <div style={{ display: "flex", width: "100%", height: "100%", fontFamily: "Figtree" }}>
       <div
         style={{
@@ -62,53 +63,14 @@ export async function sharePicture({ title, topic, cover }: Article) {
           {title}
         </div>
       </div>
-      <div
-        style={{
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          width: 448,
-          padding: "64px 52px 56px",
-          background: tintInk,
-          color: tint,
-        }}
-      >
-        <svg
-          width={wide}
-          height={(wide / across) * HEIGHT}
-          viewBox={`0 0 ${across} ${HEIGHT}`}
-        >
-          {marks.map(({ filled, ...box }, i) => (
-            <rect key={i} {...box} rx={0.9} fill={tint} opacity={filled ? 1 : 0.22} />
-          ))}
-        </svg>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div
-            style={{
-              display: "flex",
-              fontFamily: "Bricolage",
-              fontWeight: 600,
-              fontSize: Math.min(100, 620 / cover.fact.length),
-              lineHeight: 1,
-              letterSpacing: "-0.05em",
-              whiteSpace: "nowrap",
-            }}
-          >
-            {cover.fact}
-          </div>
-          <div
-            style={{
-              display: "flex",
-              marginTop: 16,
-              fontSize: 28,
-              lineHeight: 1.3,
-              textWrap: "balance",
-            }}
-          >
-            {cover.caption}
-          </div>
-        </div>
-      </div>
+      {/* eslint-disable-next-line @next/next/no-img-element -- next/image can't be used in here */}
+      <img
+        src={await photo(slug)}
+        alt=""
+        width={448}
+        height={630}
+        style={{ objectFit: "cover" }}
+      />
     </div>,
     {
       ...SHARE_SIZE,
@@ -120,4 +82,7 @@ export async function sharePicture({ title, topic, cover }: Article) {
       ]),
     },
   );
+  // As a PNG, a photo makes this too heavy for WhatsApp, which then shows no picture at all.
+  const small = await sharp(await picture.arrayBuffer()).jpeg({ quality: 82 }).toBuffer();
+  return new Response(new Uint8Array(small), { headers: { "Content-Type": "image/jpeg" } });
 }

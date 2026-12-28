@@ -7,7 +7,6 @@ import {
   HIV_ACT,
   LABOUR_ACT,
   PWC_INCOME,
-  range,
 } from "./shared.ts";
 
 export const LEAVE: Entry[] = [
@@ -19,11 +18,7 @@ export const LEAVE: Entry[] = [
     answer:
       "Nigeria votes on Saturday 16 January and Saturday 6 February 2027. Neither day is automatically a public holiday, but police have stopped vehicles until 6pm at past elections. If you open on Saturdays, plan to close or open late, and tell staff now.",
     published: "2026-12-28",
-    cover: {
-      fact: "16 January",
-      caption: "and 6 February, both Saturdays",
-      marks: { squares: 31, columns: 7, filled: [16], skip: 4 },
-    },
+    photo: { id: "photo-1559998653-8d54ecd591c9", alt: "A voter checking for her name on the voters’ list in Nigeria’s 2019 election" },
     product: {
       key: "time",
       text: "In CentaHR you can change the rota for both Saturdays, block the dates you can’t spare anyone, and send one announcement to every branch.",
@@ -43,11 +38,7 @@ export const LEAVE: Entry[] = [
     answer:
       "Ramadan 2027 is expected from around Monday 8 February. We found no law that sets shorter hours for private companies, so agree changes with your team: an earlier start, hard work in the morning, a break at sunset, and the same choice for everyone.",
     published: "2026-12-28",
-    cover: {
-      fact: "8 February",
-      caption: "when Ramadan is expected to begin",
-      marks: { squares: 28, columns: 7, filled: range(8, 28) },
-    },
+    photo: { id: "photo-1633677493258-9cf435ecae66", alt: "A bowl of dates, a glass of water, prayer beads and a prayer mat" },
     product: {
       key: "time",
       text: "In CentaHR you can add shifts for the month, plan the rota weeks ahead, and people see their new times on their phones.",
@@ -67,11 +58,7 @@ export const LEAVE: Entry[] = [
     answer:
       "Maternity leave in Nigeria is 12 weeks: six before the birth and six after. After six months’ service you pay at least half her wages for it, and many employers pay in full. You can’t give her notice while she’s away.",
     published: "2026-12-21",
-    cover: {
-      fact: "12 weeks",
-      caption: "six before the birth and six after",
-      marks: { squares: 12, columns: 6, filled: range(7, 12) },
-    },
+    photo: { id: "photo-1688387910037-ea84752f2810", alt: "A pregnant woman in a green dress, smiling in a garden" },
     product: {
       key: "time",
       text: "Set up maternity leave once in CentaHR, with its own number of days. It shows on the team’s calendar, so cover gets planned early.",
@@ -100,11 +87,7 @@ export const LEAVE: Entry[] = [
     answer:
       "The Labour Act’s minimum is six working days of paid holiday after a year’s service, up to 12 working days of paid sick leave a year, and maternity leave from six weeks before the birth to six weeks after it. Your contracts can give more.",
     published: "2026-12-21",
-    cover: {
-      fact: "6 days",
-      caption: "of paid holiday is the legal minimum",
-      marks: { squares: 24, columns: 6, filled: range(1, 6) },
-    },
+    photo: { id: "photo-1646668072507-b2215b873c70", alt: "A hammock between palm trees on a white beach" },
     product: {
       key: "time",
       text: "Set up each type of leave once in CentaHR. People ask from their phones, their manager approves, and the balance looks after itself.",
@@ -120,11 +103,7 @@ export const LEAVE: Entry[] = [
     answer:
       "Eight of 2027’s holidays have dates we already know, and four of them fall on a weekend. The law doesn’t give a weekday in return, but the government can declare one. Eid and Maulud depend on the moon.",
     published: "2026-12-21",
-    cover: {
-      fact: "4 of 8",
-      caption: "known holidays fall on a weekend in 2027",
-      marks: { squares: 8, columns: 4, filled: [4, 5, 7, 8] },
-    },
+    photo: { id: "photo-1679480129025-083222f76e3b", alt: "The green and white Nigerian flag" },
     product: {
       key: "time",
       text: "CentaHR’s calendar shows leave, public holidays and the days you’ve blocked, so you can see who’s off before you approve anything.",
@@ -149,11 +128,7 @@ export const LEAVE: Entry[] = [
     answer:
       "A leave policy should say how many days people get, how to ask, which dates are blocked, what carries over and what happens when someone leaves. Copy the one below and change the numbers. The legal minimum for annual leave is six working days.",
     published: "2026-12-21",
-    cover: {
-      fact: "15 days",
-      caption: "of annual leave is a good place to start",
-      marks: { squares: 20, columns: 5, filled: range(1, 15) },
-    },
+    photo: { id: "photo-1783099779469-5b02ae272c09", alt: "An open planner with a pen on it" },
     product: {
       key: "time",
       text: "Turn this policy into settings in CentaHR: days, carry-over, blocked dates and who approves. The balances then look after themselves.",
@@ -171,11 +146,7 @@ export const LEAVE: Entry[] = [
     answer:
       "Under the Labour Act, a worker gets up to 12 working days of paid sick leave in a calendar year, with a certificate from a registered medical practitioner. When the days run out, look at unpaid leave or lighter work before you think about ending the job.",
     published: "2026-12-21",
-    cover: {
-      fact: "12 days",
-      caption: "of paid sickness a year, with a certificate",
-      marks: { squares: 36, columns: 12, filled: range(1, 12) },
-    },
+    photo: { id: "photo-1594790628624-9e563bea851d", alt: "A thermometer in an open hand" },
     product: {
       key: "time",
       text: "People record sick leave from their phone, their balance updates, and you can see patterns across the year in one report.",
@@ -196,11 +167,7 @@ export const LEAVE: Entry[] = [
     answer:
       "The Labour Act sets no maximum week and no overtime rate. Normal hours are what you agree, and anything over them is overtime. It does give people an hour’s rest in a day of six hours or more, and 24 hours off in every seven days.",
     published: "2026-12-21",
-    cover: {
-      fact: "1 hour",
-      caption: "of rest in any day of six hours or more",
-      marks: { squares: 9, columns: 9, filled: [5] },
-    },
+    photo: { id: "photo-1772059409102-86d89782265b", alt: "People still at their desks, seen through office windows at night" },
     product: {
       key: "time",
       text: "Staff clock in on their phones, CentaHR measures lateness and overtime against each person’s shift, and the hours are there on payday.",
@@ -226,11 +193,7 @@ export const LEAVE: Entry[] = [
     answer:
       "No law gives fathers in private companies paternity leave. Federal civil servants get 14 working days, once every two years, for up to four children. Ten working days on full pay is a good policy for most companies.",
     published: "2026-12-21",
-    cover: {
-      fact: "0 days",
-      caption: "is what the law gives fathers in private companies",
-      marks: { squares: 10, columns: 5, filled: [] },
-    },
+    photo: { id: "photo-1597698125420-e6201dd444ff", alt: "A father leaning over the baby in his arms" },
     product: {
       key: "time",
       text: "Add paternity leave to CentaHR as its own type, with your number of days, and it stays separate from annual leave.",
@@ -255,11 +218,7 @@ export const LEAVE: Entry[] = [
     answer:
       "No Nigerian law says how many days’ absence ends a job, so your contract or handbook has to. Call them and their emergency contact, write twice with a date to reply by, and only then decide. Keep a record of each step.",
     published: "2026-12-21",
-    cover: {
-      fact: "Day 3",
-      caption: "is when the first letter goes out",
-      marks: { squares: 10, columns: 5, filled: [3, 7] },
-    },
+    photo: { id: "photo-1590945213328-ab2d0bbd1e88", alt: "An empty office chair against an orange wall" },
     product: {
       key: "time",
       text: "CentaHR shows who hasn’t clocked in today, person by person, and keeps everyone’s emergency contact on their record.",
@@ -284,11 +243,7 @@ export const LEAVE: Entry[] = [
     answer:
       "NSITF is insurance for people hurt or made ill by their work. Every employer pays 1% of monthly payroll, and it can’t come out of anyone’s salary. If someone’s injured, report it within seven days. Report a death immediately.",
     published: "2026-12-21",
-    cover: {
-      fact: "7 days",
-      caption: "to report an injury at work",
-      marks: { squares: 14, columns: 7, filled: range(1, 7) },
-    },
+    photo: { id: "photo-1740825961434-e9287638592b", alt: "Two builders in hard hats sitting on a roof" },
     product: {
       key: "pay",
       text: "CentaHR shows your total payroll for each month, so working out the 1% takes one line, and it keeps each person’s emergency contact to hand.",

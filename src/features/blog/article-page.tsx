@@ -43,7 +43,12 @@ export async function ArticlePage({ article, children }: { article: Article; chi
                 <span>{minutes} minute read</span>
               </p>
             </div>
-            <Cover article={article} bg="#ffffff" className="enter aspect-[4/3]" />
+            <Cover
+              article={article}
+              sizes="(max-width: 1024px) 92vw, 520px"
+              first
+              className="enter"
+            />
           </div>
         </header>
 
