@@ -10,7 +10,6 @@ import {
   PENCOM_FAQ,
   PWC_INCOME,
   TAX_ADMINISTRATION_ACT,
-  range,
 } from "./shared.ts";
 
 export const HIRING: Entry[] = [
@@ -22,11 +21,7 @@ export const HIRING: Entry[] = [
     answer:
       "An offer letter needs the job, the place, gross pay and how it’s split, start date, hours, probation, notice, what the offer depends on, and a date to reply by. One page is enough. The full contract can follow, within three months of the first day.",
     published: "2026-12-21",
-    cover: {
-      fact: "1 page",
-      caption: "with seven things in it",
-      marks: { squares: 7, columns: 7, filled: range(1, 7) },
-    },
+    photo: { id: "photo-1521791055366-0d553872125f", alt: "A hand signing a letter" },
     product: {
       key: "hiring",
       text: "Save this letter as a template in CentaHR, fill in the name, pay and start date, and they sign it from their phone.",
@@ -45,11 +40,7 @@ export const HIRING: Entry[] = [
     answer:
       "The Labour Act gives you three months from someone’s first day to put their terms in writing: who employs them, the job, pay, hours, holidays, sick pay and notice. A signed contract that covers all of it, with a copy for them, does the job.",
     published: "2026-12-21",
-    cover: {
-      fact: "3 months",
-      caption: "is the longest you can wait to put terms in writing",
-      marks: { squares: 12, columns: 6, filled: range(1, 3) },
-    },
+    photo: { id: "photo-1627518788331-b3b7fdaa382f", alt: "Hands signing a contract on a wooden desk" },
     product: {
       key: "hiring",
       text: "Write the offer once as a template in CentaHR, fill in the name, pay and start date, and they sign it from their phone.",
@@ -64,11 +55,7 @@ export const HIRING: Entry[] = [
     answer:
       "Ask what people have done, not what they would do: “Tell me about a time something went wrong. What did you do?” Choose five or six questions, ask everyone the same ones, and score each answer straight afterwards. Leave out marriage, religion and age.",
     published: "2026-12-21",
-    cover: {
-      fact: "12",
-      caption: "questions about what someone has really done",
-      marks: { squares: 12, columns: 6, filled: range(1, 6) },
-    },
+    photo: { id: "photo-1739285452629-2672b13fa42d", alt: "A man answering a question across a desk" },
     product: {
       key: "hiring",
       text: "Each interviewer fills in the same scorecard in CentaHR, so you compare what people said and not who you liked.",
@@ -88,11 +75,7 @@ export const HIRING: Entry[] = [
     answer:
       "Nigerian law doesn’t ask for a guarantor. If you want one, the form has to say plainly that they could have to pay, how much and for how long. A reference isn’t a guarantee. For most jobs, two calls to past managers tell you more.",
     published: "2026-12-21",
-    cover: {
-      fact: "2 calls",
-      caption: "tell you more than a signed form",
-      marks: { squares: 2, columns: 2, filled: [1, 2] },
-    },
+    photo: { id: "photo-1521791136064-7986c2920216", alt: "Two people shaking hands" },
     product: {
       key: "hiring",
       text: "Keep each candidate’s CV, messages and interview scores on one page in CentaHR, from the first application to the signed offer.",
@@ -113,11 +96,7 @@ export const HIRING: Entry[] = [
     answer:
       "Have their login, contract and first task ready before they arrive. Spend day one on people and safety, the middle of the week on one task at a time, and Friday on an honest talk about how it went.",
     published: "2026-12-21",
-    cover: {
-      fact: "5 days",
-      caption: "from the front door to working alone",
-      marks: { bars: [1, 2, 3, 4, 5] },
-    },
+    photo: { id: "photo-1531482615713-2afd69097998", alt: "A woman showing a colleague something on his computer" },
     product: {
       key: "people",
       text: "Add someone to CentaHR with a name, an email and a start date. They get an invite, fill in their own details and see their first tasks on their phone.",
@@ -132,11 +111,7 @@ export const HIRING: Entry[] = [
     answer:
       "Write down the job, interview, check references and get an offer letter signed. Then register for PAYE with their state’s tax authority and with the NSITF. Pension starts at three staff and ITF at five. Budget about 1% on top of the salary, or 10% with pension.",
     published: "2026-12-21",
-    cover: {
-      fact: "₦219,000",
-      caption: "is what a ₦200,000 salary can cost you",
-      marks: { bars: [200, 17, 2] },
-    },
+    photo: { id: "photo-1668875438804-5f472c3bf565", alt: "A shop owner behind his counter, surrounded by stock" },
     product: {
       key: "people",
       text: "Add someone to CentaHR with a name, an email and a start date. They fill in their own bank, tax and pension details before the first payday.",
@@ -161,11 +136,7 @@ export const HIRING: Entry[] = [
     answer:
       "Start with a plain job title, the place and the pay. List four or five tasks and no more than three things people need. Say how to apply, by when, and that it’s free. Describe the work, not the person, and leave out age, sex and religion.",
     published: "2026-12-21",
-    cover: {
-      fact: "3 things",
-      caption: "they need, and no more than that",
-      marks: { squares: 10, columns: 5, filled: [1, 2, 3] },
-    },
+    photo: { id: "photo-1653038417332-6db0ff9d4bfb", alt: "A typewriter with “Job application” typed on the page" },
     product: {
       key: "hiring",
       text: "Post the job from CentaHR with its own page and form. Applications land on one board, with email templates for the replies.",
@@ -184,11 +155,7 @@ export const HIRING: Entry[] = [
     answer:
       "It depends on how the work is done, not what the agreement is called. Someone on a monthly salary, with your hours, your equipment and a manager, is an employee. Someone paid by the job who can send a substitute is a contractor.",
     published: "2026-12-21",
-    cover: {
-      fact: "6 signs",
-      caption: "that tell a contractor from an employee",
-      marks: { squares: 6, columns: 6, filled: range(1, 6) },
-    },
+    photo: { id: "photo-1688241319965-4276aac54bb0", alt: "A furniture maker talking to someone among his wooden frames" },
     product: {
       key: "people",
       text: "CentaHR keeps everyone’s job, pay and start date on one record, so you can see who’s on payroll and who should be.",
@@ -214,11 +181,7 @@ export const HIRING: Entry[] = [
     answer:
       "The Labour Act says to keep each worker’s basic details and pay records for three years. The Nigeria Data Protection Act says not to keep more than you need, or for longer than you need. So write down what you hold and when you’ll delete it.",
     published: "2026-12-21",
-    cover: {
-      fact: "3 years",
-      caption: "is how long the Labour Act says to keep records",
-      marks: { squares: 36, columns: 12, filled: range(1, 36) },
-    },
+    photo: { id: "photo-1569235186275-626cb53b83ce", alt: "An open filing cabinet drawer full of cards" },
     product: {
       key: "people",
       text: "CentaHR keeps each person’s file in one place, and you decide who can see pay, documents and personal details.",

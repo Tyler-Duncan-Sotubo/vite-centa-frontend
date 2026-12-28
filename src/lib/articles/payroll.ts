@@ -11,7 +11,6 @@ import {
   PWC_INCOME,
   PWC_TAX,
   TAX_ADMINISTRATION_ACT,
-  range,
 } from "./shared.ts";
 
 export const PAYROLL: Entry[] = [
@@ -23,11 +22,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "Every employer files a yearly PAYE return by 31 January, showing each person’s gross pay, deductions, net pay and tax for the year before. In 2027 that’s a Sunday, so file by Friday 29 January, with each state where your staff live.",
     published: "2026-12-28",
-    cover: {
-      fact: "31 January",
-      caption: "is a Sunday, so file by the 29th",
-      marks: { squares: 31, columns: 7, filled: [29, 31], skip: 4 },
-    },
+    photo: { id: "photo-1648201637025-1c77b9be3013", alt: "A calculator and a pen on a page of figures" },
     product: {
       key: "pay",
       text: "CentaHR keeps a PAYE file for every month you’ve paid, a year to date report for each person, and a list of who’s missing a tax number.",
@@ -48,11 +43,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "Say how much, from when, why, how the new pay is split, and that the rest of the contract stays the same. Give it to the person before payday, and within a month of the change. A ₦20,000 rise costs you about ₦21,900 with pension and NSITF.",
     published: "2026-12-28",
-    cover: {
-      fact: "₦21,900",
-      caption: "what a ₦20,000 rise costs you a month",
-      marks: { bars: [200, 220] },
-    },
+    photo: { id: "photo-1739302750695-31a8c978c770", alt: "Two women laughing at a meeting table, one with her hand up" },
     product: {
       key: "pay",
       text: "In CentaHR you set the new salary and the date it starts, and the next payroll uses it. The variance report shows what changed since last month.",
@@ -73,11 +64,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "The first ₦800,000 someone earns in a year is tax free. Above that, each slice of pay has its own rate, from 15% up to 25%. Pension, NHF and rent relief come off before the tax is worked out.",
     published: "2026-12-21",
-    cover: {
-      fact: "₦800,000",
-      caption: "a year before any tax",
-      marks: { bars: [0, 15, 18, 21, 23, 25] },
-    },
+    photo: { id: "photo-1554224155-8d04cb21cd6c", alt: "A hand holding a phone with the calculator open" },
     product: {
       key: "pay",
       text: "CentaHR works out PAYE, pension and NHF for each person under the Nigeria Tax Act 2025, and shows you every deduction before you approve the run.",
@@ -108,11 +95,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "The national minimum wage is ₦70,000 a month before deductions. Private employers have to pay it if they have 25 staff or more. Someone earning it pays no income tax, though pension still comes off. The next review is due in 2027.",
     published: "2026-12-21",
-    cover: {
-      fact: "₦70,000",
-      caption: "a month, up from ₦30,000",
-      marks: { bars: [30, 70] },
-    },
+    photo: { id: "photo-1678693362793-e2fffac536d0", alt: "Hands counting ₦1,000 notes" },
     product: {
       key: "pay",
       text: "CentaHR shows every salary in one list, with what each person takes home and what they cost you, so you can see who a new minimum wage would affect.",
@@ -135,11 +118,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "Pension is at least 18% of basic, housing and transport: 8% from the employee and 10% from you. The regulator says it’s compulsory from three staff. Pay it within seven working days of paying salaries, or it costs at least 2% a month.",
     published: "2026-12-21",
-    cover: {
-      fact: "18%",
-      caption: "8% from them and 10% from you",
-      marks: { bars: [8, 10] },
-    },
+    photo: { id: "photo-1718010588689-9806ce642d39", alt: "An older man and woman laughing together at a phone" },
     product: {
       key: "pay",
       text: "CentaHR works out both shares for each person on every run, and gives you a pension file with the PINs and amounts to pay from.",
@@ -162,11 +141,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "A leaver is owed salary to their last day, holiday they’ve earned and not taken, and pay instead of notice if you ended the job without it. Gratuity is only due if your contract or policy promises it. Wages are due by the end of the notice.",
     published: "2026-12-21",
-    cover: {
-      fact: "11 of 21",
-      caption: "working days’ pay for someone who leaves on the 15th",
-      marks: { squares: 21, columns: 7, filled: range(1, 11) },
-    },
+    photo: { id: "photo-1678693361474-d9aa8a7a96cc", alt: "A folded stack of ₦1,000 notes" },
     product: {
       key: "people",
       text: "CentaHR gives each leaver a checklist with the items to hand back, and switches off their sign-in when they go.",
@@ -188,11 +163,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "The law doesn’t say how to split a salary, but the split decides the pension. Pension is worked out on at least basic, housing and transport together. A common structure is half basic, a quarter housing and a tenth transport.",
     published: "2026-12-21",
-    cover: {
-      fact: "85%",
-      caption: "of pay counts for pension in a common split",
-      marks: { bars: [50, 25, 10, 15] },
-    },
+    photo: { id: "photo-1678693362448-27bc143e74d9", alt: "₦1,000 notes spread out on a table" },
     product: {
       key: "pay",
       text: "Put in one gross figure and CentaHR splits it into basic, housing, transport and other allowances, then works out the pension and tax.",
@@ -212,12 +183,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "Every month: PAYE by the 10th of the next month, pension within seven working days of paying salaries, and NSITF. Every year: the PAYE return by 31 January and ITF by 1 April.",
     published: "2026-12-21",
-    cover: {
-      fact: "The 10th",
-      caption: "is when last month’s PAYE is due",
-      // January 2027, which starts on a Friday.
-      marks: { squares: 31, columns: 7, filled: [10, 31], skip: 4 },
-    },
+    photo: { id: "photo-1553034710-47f9e03ff808", alt: "A blank monthly calendar on a desk" },
     product: {
       key: "pay",
       text: "Every pay run in CentaHR adds up the PAYE, pension and NHF you have to send. Download the file, pay it from your bank, then mark it done.",
@@ -250,11 +216,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "You can take off tax, pension, advances and money someone has agreed to repay. You can’t fine people. For loss or damage you need a labour officer’s written consent first. All the deductions in a month can’t pass a third of that month’s wages.",
     published: "2026-12-21",
-    cover: {
-      fact: "One third",
-      caption: "of a month’s wages is the most you can take off",
-      marks: { squares: 3, columns: 3, filled: [1] },
-    },
+    photo: { id: "photo-1624811532681-e58a7e25f273", alt: "Hands opening a leather wallet" },
     product: {
       key: "pay",
       text: "Deductions in CentaHR have names, and they’re listed on the payslip, so people can see what was taken and why.",
@@ -273,11 +235,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "A 13th month salary isn’t compulsory in Nigeria, unless your contract or offer letter promises it. It’s taxed as pay at the person’s highest rate, so a ₦500,000 bonus for someone on ₦500,000 a month comes to ₦410,000 after tax.",
     published: "2026-12-21",
-    cover: {
-      fact: "13th month",
-      caption: "isn’t compulsory, but it is taxed",
-      marks: { squares: 13, columns: 7, filled: [13] },
-    },
+    photo: { id: "photo-1607876039456-176ebc4a0358", alt: "Hands holding a white gift box with a red Christmas ribbon" },
     product: {
       key: "pay",
       text: "Pay a bonus with the month’s salaries in CentaHR, or in a run of its own. Someone else can approve it first, and it’s on the payslip.",
@@ -297,11 +255,7 @@ export const PAYROLL: Entry[] = [
     answer:
       "Under the Labour Act you can advance a worker up to one month’s wages, take it back over at least three months, and charge nothing for it. Keep all deductions, tax and pension included, under a third of the month’s pay.",
     published: "2026-12-21",
-    cover: {
-      fact: "3 months",
-      caption: "is the soonest you can take it all back",
-      marks: { bars: [40, 40, 40] },
-    },
+    photo: { id: "photo-1585143790814-b40d4b829e4a", alt: "Coins spilling out of a glass jar" },
     product: {
       key: "pay",
       text: "Staff ask for an advance on their phone and you approve it. CentaHR takes each repayment from their pay and stops when it’s cleared.",
